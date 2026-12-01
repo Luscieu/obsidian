@@ -218,8 +218,37 @@ Straw man - putting the opponent in an implausible situation where you can easil
 
 Suppressed evidence - cherrypicking
 
+Memory Biases:
+- Recency 
+	- tend to remember more recently presented info
+- Primacy
+	- tend to remember start of list or sequence
+- Availability
+	- tend to base our estimates based on the examples we can think of, which would tend to be the easiest ones to recall
+- Exposure
+	- respond more positively to things youve already encountered, it is how ads work even if you dont click or interact with them
+- Emotional and dramatic events
+	- overestimate probability of emotional events
+- Individual cases vs Stats
+	- more moved by vividly described individual case rather than stats even though the stats are likely the better metric
+- Imagination
+	- imagining an event makes us think it is more likely to happen
 
+Context Bias:
+- Anchoring
+	- Use an arbitrary number to make our judgement after shifting the estimate by a bit
+- Agent metaphor
+	- Describing something in terms normally used to describe people, biases us towards predicting the thing's behaviour in line with the metaphorical description
+- Framing effect
+	- people choose the option framed with the positive over the negative
 
+Evidential failures:
+- confirmation bias
+	- looking for evidence confirming our belief rather that disconfirming
+- belief perseverance
+	- belief stands even after disproved
 
-
+Ego biases:
+- Above average 
+	- we tend to think we are above average at any given ability
 
