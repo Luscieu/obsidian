@@ -252,3 +252,6 @@ Ego biases:
 - Above average 
 	- we tend to think we are above average at any given ability
 
+Fake new: fabricated stories to be passed off as real stories
+
+False news:
