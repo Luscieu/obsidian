@@ -254,4 +254,13 @@ Ego biases:
 
 Fake new: fabricated stories to be passed off as real stories
 
-False news:
+False news: stories that turn out to be false
+
+Misleading reports: stories that present something in misleading ways
+- might omit certain details
+- use loaded term with emotional connotations
+- clickbait
+
+News satire: same format as real news, fabricated, with implicit messages to be taken seriously
+
+
